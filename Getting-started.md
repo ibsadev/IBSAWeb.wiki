@@ -4,7 +4,7 @@ For this project, any text editor will work for our project: vim, emacs, Sublime
 For the sake of cohesion, this guide will work mostly with npm and Visual Studio code.
 
 If you haven't already:
-1. Install Visual Studio Code for your computer code.visualstudio.com/download
+1. Install Visual Studio Code for your computer: code.visualstudio.com/download
 2. Once installed, open up your new app
 3. Hit `CTRL+SHIFT+X` (Windows) or `COMMAND+SHIFT+X` (Mac)
 4. You should now be inside the marketplace. Step 5 is optional but helpful if you like the built-in tools for the project.
@@ -14,6 +14,16 @@ If you haven't already:
 > b. `JavaScript (ES6) code snippets`
 
 > c. `Sass/Less/Scss/Typescript/Javascript/Jade/Pug Compile Hero Pro`
-6. Install npm and Node.js on your computer https://www.npmjs.com/get-npm
+6. Install npm and Node.js on your computer: https://www.npmjs.com/get-npm
+7. Check that you have all the dependencies
+8. If you have a Windows, download git: https://git-scm.com/downloads
+9. Check that all your dependencies have been installed
+```
+git --version
+
+node -v
+
+npm -v
+```
 
 That's it! You're done!
