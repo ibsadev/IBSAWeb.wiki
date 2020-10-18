@@ -4,7 +4,7 @@ For the most part, you should not be pushing into anyone else's branch unless yo
 
 The two branches that should only be filled with pull requests instead of pushes are the `master` branch and the `submaster` branch. For the sanity of managers, only generate pull requests for `submaster`. Additionally, when pulling, pull from `submaster`. Managers will be the only ones to merge `submaster` to `master`, as master contains the pipeline and code to our official website.
 
-Anytime you want to push a change to your branch:
+# Pushing to your branch
 1. Check the Discord if your branch is behind submaster. If not, skip to step 3.
 2. If you are behind:
 > a. `git checkout submaster`
