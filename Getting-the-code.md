@@ -1,0 +1,40 @@
+Welcome to the second tutorial! 
+
+The process of cloning and pulling from GitHub is quite straightforward. As a general rule, if you are a developer, please keep your branch up to date with `submaster`. 
+
+# Getting the project
+1. To get the project, open up your command line or terminal
+2. Type in the following command
+> a. On Windows:
+```
+dir Desktop 
+
+git clone https://github.com/ibsadev/IBSAWeb.git
+```
+> b. On Mac:
+```
+cd Desktop 
+
+git clone https://github.com/ibsadev/IBSAWeb.git
+```
+3. Once you have cloned, open up Visual Studio code
+4. Press `CTRL+O` (Windows) or `COMMAND+O` (Mac)
+5. Press `` CTRL+` `` (backtick), this should open your terminal in VS Code
+6. Run the commands:
+```
+git checkout submaster
+/* Alternatively, if you're a developer 'git checkout <my_branch>' */
+
+git pull
+```
+7. If you are looking to run server
+```
+npm install
+/* 
+ * The command above only be run ONCE, 
+ * for all other times, unless you are 
+ * recloning, skip the command above
+ */
+
+npm run dev
+```
