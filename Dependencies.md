@@ -10,8 +10,10 @@ If you haven't already:
 4. You should now be inside the marketplace. Step 5 is optional but helpful if you like the built-in tools for the project.
 5. Search for and install the following packages:
 > a. `HTML CSS Support`
+
 > b. `JavaScript (ES6) code snippets`
-> a. `Sass/Less/Scss/Typescript/Javascript/Jade/Pug Compile Hero Pro`
+
+> c. `Sass/Less/Scss/Typescript/Javascript/Jade/Pug Compile Hero Pro`
 6. Install npm and Node.js on your computer https://www.npmjs.com/get-npm
 
 That's it! You're done!
