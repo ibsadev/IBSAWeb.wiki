@@ -26,4 +26,4 @@ node -v
 npm -v
 ```
 
-That's it! You're done!
+That's it! You're done! Your next tutorial will be [Getting the code](https://github.com/ibsadev/IBSAWeb/wiki/Getting-the-code)
