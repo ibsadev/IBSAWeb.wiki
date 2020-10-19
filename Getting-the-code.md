@@ -1,4 +1,4 @@
-Welcome to the second tutorial! 
+Welcome to the second tutorial! If you haven't already, check our first tutorial: [Getting started](https://github.com/ibsadev/IBSAWeb/wiki/Getting-started)
 
 The process of cloning and pulling from GitHub is quite straightforward. As a general rule, if you are a developer, please keep your branch up to date with `submaster`. 
 
