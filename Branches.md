@@ -1,3 +1,5 @@
+If you don't have the project yet, check out this tutorial on how to get it: [Getting the code](https://github.com/ibsadev/IBSAWeb/wiki/Getting-the-code)
+
 The branches in this Github have been split for developers already. Simply put, your branch as a developer on this project will be organized by your first initial, followed by your last name (i.e. "John Doe" -> `jdoe`). 
 
 For the most part, you should not be pushing into anyone else's branch unless you and they have a previously discussed reason.
