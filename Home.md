@@ -7,7 +7,45 @@ IBSAWeb is a team of Indonesian students, domestic and abroad, working together 
 This website is entirely free and sponsored by IBSA. You will get to network with UCLA Alumni, current students, and even incoming students. Why not give it a try?
 
 # The Development Team
+### Brian Roysar Sinambela
+_Major:_ Computer Science
 
+_LinkedIn:_ https://www.linkedin.com/in/brianroysar/
+
+### Bryan Simca
+_Major:_ Mechanical and Aerospace Engineer
+
+_LinkedIn:_ https://www.linkedin.com/in/bryan-simca/
+
+### Daphne Marina
+_Major:_ Physiological Sciences
+
+_LinkedIn:_ https://www.linkedin.com/in/daphne-marina-9586591b3/
+
+### Ermano Winata
+_Major:_ Mathematics of Computation
+
+_LinkedIn:_ https://www.linkedin.com/in/ermanowinata/
+
+### Harry Ramli
+_Major:_ Computer Science
+
+_LinkedIn:_ https://www.linkedin.com/in/harryramli/
+
+### Michelle Gunawan
+_Major:_ Computer Science
+
+_LinkedIn:_ https://www.linkedin.com/in/michelle-gunawan/
+
+### Natanael Wijaya
+_Major:_ Data Theory
+
+_LinkedIn:_ https://www.linkedin.com/in/natanael-wijaya-437631194/
+
+### Nathan Tjoar
+_Major:_ Computer Science and Engineering
+
+_LinkedIn:_ https://www.https://www.linkedin.com/in/nathan-tjoar-6985121b6/
 
 # Must Reads for Developers
 ### Repository Managers
