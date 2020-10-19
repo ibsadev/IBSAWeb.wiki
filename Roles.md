@@ -13,3 +13,24 @@ Roles on this server are pertinent to how this repository works. Different roles
 - `frontend`: Has `write` access
 - `qatest`: Has `triage` access
 - `ibsa-board`: Has `read` access
+
+# Teams and Members
+### repo-managers
+- [Bryan Simca](https://www.linkedin.com/in/bryan-simca/)
+- [Harry Ramli](https://www.linkedin.com/in/harryramli/)
+- [Nathan Tjoar](https://www.https://www.linkedin.com/in/nathan-tjoar-6985121b6/)
+
+### backend
+- [Bryan Simca](https://www.linkedin.com/in/bryan-simca/)
+- [Harry Ramli](https://www.linkedin.com/in/harryramli/)
+- [Nathan Tjoar](https://www.https://www.linkedin.com/in/nathan-tjoar-6985121b6/)
+
+### frontend
+- [Brian Sinambela](https://www.linkedin.com/in/brianroysar/)
+- [Bryan Simca](https://www.linkedin.com/in/bryan-simca/)
+- [Ermano Winata](https://www.linkedin.com/in/ermanowinata/)
+- [Michelle Gunawan](https://www.linkedin.com/in/michelle-gunawan/)
+- [Natanael Wijaya](https://www.linkedin.com/in/natanael-wijaya-437631194/)
+
+### qatest
+- [Daphne Marina](https://www.linkedin.com/in/daphne-marina-9586591b3/)
