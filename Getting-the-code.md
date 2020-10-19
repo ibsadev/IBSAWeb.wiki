@@ -40,3 +40,5 @@ npm run dev
 ```
 
 Next tutorial: [Branches](https://github.com/ibsadev/IBSAWeb/wiki/Branches)
+
+Also useful if you don't like git commands: [Fork](https://github.com/ibsadev/IBSAWeb/wiki/Fork)
