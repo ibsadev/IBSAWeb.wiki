@@ -12,40 +12,56 @@ _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/brianroysar/
 
+_GitHub:_ https://github.com/brianroysar
+
 ### Bryan Simca
 _Major:_ Mechanical and Aerospace Engineer
 
 _LinkedIn:_ https://www.linkedin.com/in/bryan-simca/
+
+_GitHub:_ https://github.com/bryansimca20
 
 ### Daphne Marina
 _Major:_ Physiological Sciences
 
 _LinkedIn:_ https://www.linkedin.com/in/daphne-marina-9586591b3/
 
+_GitHub:_ https://github.com/daphnemarina
+
 ### Ermano Winata
 _Major:_ Mathematics of Computation
 
 _LinkedIn:_ https://www.linkedin.com/in/ermanowinata/
+
+_GitHub:_ https://github.com/ewinata
 
 ### Harry Ramli
 _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/harryramli/
 
+_GitHub:_ https://github.com/hramli
+
 ### Michelle Gunawan
 _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/michelle-gunawan/
+
+_GitHub:_ https://github.com/MichelleGunawan
 
 ### Natanael Wijaya
 _Major:_ Data Theory
 
 _LinkedIn:_ https://www.linkedin.com/in/natanael-wijaya-437631194/
 
+_GitHub:_ https://github.com/natwijaya67
+
 ### Nathan Tjoar
 _Major:_ Computer Science and Engineering
 
 _LinkedIn:_ https://www.https://www.linkedin.com/in/nathan-tjoar-6985121b6/
+
+_GitHub:_ https://github.com/ntjoar
 
 # Must Reads for Developers
 ### Repository Managers
