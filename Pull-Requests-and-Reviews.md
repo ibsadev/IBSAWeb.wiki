@@ -25,3 +25,5 @@ By now, you've already made your edits and pushed to your branch on GitHub. To m
 4. Review the code. Ensure all pull requests have clean code and good variable naming procedures. If you don't like something or understand something now, you won't in the future.
 5. Leave comments on what else to fix for the pull requests. Otherwise, if all else works perfectly, approve the pull request and merge
 6. If you run into a merge conflict, only resolve the merge conflict if you feel comfortable doing so. Otherwise, contact another manager and the dev that generated the pull request and ask them to help!
+
+The final tutorial: [Issues and Projects](https://github.com/ibsadev/IBSAWeb/wiki/Issues-and-Projects)
