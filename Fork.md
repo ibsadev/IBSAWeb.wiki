@@ -1,4 +1,4 @@
-Fork is an extremely useful tool for GitHub if you are unfamiliar with the command line. As an additional bonus, it's free!
+**Fork is an extremely useful tool for GitHub if you are unfamiliar with the command line.** As an additional bonus, it's free!
 
 Install Fork: https://git-fork.com/
 
