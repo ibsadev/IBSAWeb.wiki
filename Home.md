@@ -10,56 +10,56 @@ Our hope with this website is to help promote that community further and create 
 This website is entirely free and sponsored by IBSA. You will get to network with UCLA Alumni, current students, and even incoming students. Why not give it a try?
 
 # The Development Team
-### Brian Roysar Sinambela
+### Brian Roysar Sinambela (Frontend Developer)
 _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/brianroysar/
 
 _GitHub:_ https://github.com/brianroysar
 
-### Bryan Simca
-_Major:_ Mechanical and Aerospace Engineer
+### Bryan Simca (Project Manager/Full Stack Developer)
+_Major:_ Mechanical and Aerospace Engineer 
 
 _LinkedIn:_ https://www.linkedin.com/in/bryan-simca/
 
 _GitHub:_ https://github.com/bryansimca20
 
-### Daphne Marina
+### Daphne Marina (QA Tester)
 _Major:_ Physiological Sciences
 
 _LinkedIn:_ https://www.linkedin.com/in/daphne-marina-9586591b3/
 
 _GitHub:_ https://github.com/daphnemarina
 
-### Ermano Winata
+### Ermano Winata (Frontend Developer)
 _Major:_ Mathematics of Computation
 
 _LinkedIn:_ https://www.linkedin.com/in/ermanowinata/
 
 _GitHub:_ https://github.com/ewinata
 
-### Harry Ramli
+### Harry Ramli (Project Manager/Backend Developer)
 _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/harryramli/
 
 _GitHub:_ https://github.com/hramli
 
-### Michelle Gunawan
+### Michelle Gunawan (Frontend Developer)
 _Major:_ Computer Science
 
 _LinkedIn:_ https://www.linkedin.com/in/michelle-gunawan/
 
 _GitHub:_ https://github.com/MichelleGunawan
 
-### Natanael Wijaya
+### Natanael Wijaya (Frontend Developer)
 _Major:_ Data Theory
 
 _LinkedIn:_ https://www.linkedin.com/in/natanael-wijaya-437631194/
 
 _GitHub:_ https://github.com/natwijaya67
 
-### Nathan Tjoar
+### Nathan Tjoar (Project Manager/Backend Developer)
 _Major:_ Computer Science and Engineering
 
 _LinkedIn:_ https://www.https://www.linkedin.com/in/nathan-tjoar-6985121b6/
