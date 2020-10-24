@@ -4,7 +4,7 @@ The branches in this Github have been split for developers already. Simply put, 
 
 For the most part, you should not be pushing into anyone else's branch unless you and they have a previously discussed reason.
 
-The two branches that should only be filled with pull requests instead of pushes are the `master` branch and the `submaster` branch. For the sanity of managers, only generate pull requests for `submaster`. Additionally, when pulling, pull from `submaster`. Managers will be the only ones to merge `submaster` to `master`, as master contains the pipeline and code to our official website.
+The two branches that should only be filled with pull requests instead of pushes are the `master` branch and the `submaster` branch. For the sanity of managers, **only generate pull requests for `submaster`**. Additionally, when pulling, pull from `submaster`. Managers will be the only ones to merge `submaster` to `master`, as master contains the pipeline and code to our official website.
 
 # Pushing to your branch
 1. Check the Discord if your branch is behind submaster. If not, skip to step 3.
