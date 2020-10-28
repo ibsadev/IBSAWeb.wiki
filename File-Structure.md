@@ -19,19 +19,21 @@ frontend
 |   |   |   |
 |   |   |   |--About.js
 |   |   |   |--About.css
-|   |   |   |--... (Other Components for the corresponding component goes here
+|   |   |   |--... (Other Components for the corresponding component goes here)
 |   |   |   
 |   |   |   
 |   |   |-- Events
 |   |   |   |--Events.js
 |   |   |   |--Events.css
-|   |   |   |--...
+|   |   |   |--... (Other Components for the corresponding component goes here)
 |   |   |   
 |   |   |   
 |   |   |-- Home
-|   |   |   |--... (same folder pattern as the above)
+|   |   |   |--Home.js 
+|   |   |   |--Home.css
+|   |   |   |--... (Other Components for the corresponding component goes here)
 |   |   |   
-|   |   |-- ...
+|   |   |-- ... (Other Components for the corresponding component goes here)
 |   |    
 |   |-- styles
 |   |   |--App.css (Declare global styles here, like fonts, etc ) 
