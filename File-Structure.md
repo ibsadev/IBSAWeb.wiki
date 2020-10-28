@@ -24,7 +24,7 @@ frontend
 |   |   |   
 |   |   |-- Events
 |   |   |   |--Events.js
-|   |   |   |--About.css
+|   |   |   |--Events.css
 |   |   |   |--...
 |   |   |   
 |   |   |   
