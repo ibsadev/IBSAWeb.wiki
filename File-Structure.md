@@ -40,3 +40,25 @@ frontend
 |   |   
 |   |-- index.js
 ```         
+# Back End file structuring
+
+```
+root
+|
+|-- middleware (all middleware implementations go in here)
+|   |-- middleware.js
+|   |-- ..
+|
+|-- routes (server routes/endpoints)
+|   |-- user.js
+|   |-- login.js
+|   |-- ..
+|
+|-- models (Mongoose models)
+|   |-- User.js
+|   |-- Course.js
+|   |-- ..
+|
+|-- shared (Files containing constants/functions that can be shared/reused across modules)
+|   |-- ..
+```         
