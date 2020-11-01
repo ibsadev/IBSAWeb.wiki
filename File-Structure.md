@@ -14,9 +14,6 @@ frontend
 |   |   |
 |   |   |   
 |   |   |-- About
-|   |   |   |--images  (images for each component can go here
-|   |   |   |  |--<images>.png
-|   |   |   |
 |   |   |   |--About.js
 |   |   |   |--About.css
 |   |   |   |--... (Other Components for the corresponding component goes here)
@@ -37,6 +34,9 @@ frontend
 |   |    
 |   |-- styles
 |   |   |--App.css (Declare global styles here, like fonts, etc ) 
+|   |   
+|   |-- images
+|   |   |-- ..Contains all the static image files needed for Components
 |   |   
 |   |-- App.js
 |   |   
