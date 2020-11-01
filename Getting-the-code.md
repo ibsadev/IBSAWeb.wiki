@@ -39,6 +39,8 @@ npm install
 npm run dev
 ```
 
+NOTE: A .env file will be needed to run this project. If you are a contributor, please email a Repo Manager to get a .env file.
+
 Next tutorial: [Branches](https://github.com/ibsadev/IBSAWeb/wiki/Branches)
 
 Also useful if you don't like git commands: [Fork](https://github.com/ibsadev/IBSAWeb/wiki/Fork)
