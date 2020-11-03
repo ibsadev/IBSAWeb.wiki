@@ -27,7 +27,9 @@ git checkout submaster
 
 git pull
 ```
-7. If you are looking to run server
+7. If you are looking to run server:
+**Backend Server:**
+make sure you are in the **IBSAWeb** directory.
 ```
 npm install
 /* 
@@ -37,6 +39,16 @@ npm install
  */
 
 npm run dev
+```
+
+**Front end**
+if you are in the IBSAWeb directory, then
+```
+cd frontend
+
+npm install (run this only once)
+
+npm start
 ```
 
 NOTE: A .env file will be needed to run this project. If you are a contributor, please email a Repo Manager to get a .env file.
