@@ -29,6 +29,7 @@ git pull
 ```
 7. If you are looking to run server:
 **Backend Server:**
+
 make sure you are in the **IBSAWeb** directory.
 ```
 npm install
@@ -41,7 +42,8 @@ npm install
 npm run dev
 ```
 
-**Front end**
+**Front end:**
+
 if you are in the IBSAWeb directory, then
 ```
 cd frontend
