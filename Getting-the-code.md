@@ -28,6 +28,7 @@ git checkout submaster
 git pull
 ```
 7. If you are looking to run server:
+
 **Backend Server:**
 
 make sure you are in the **IBSAWeb** directory.
