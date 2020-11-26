@@ -1,8 +1,8 @@
 # General
 - [Getting started](https://github.com/ibsadev/IBSAWeb/wiki/Getting-started)
 - [Fork](https://github.com/ibsadev/IBSAWeb/wiki/Fork)
-- [GitHub Video Tutorial](https://youtu.be/tqWkCYLa-_M)
-- [GitHub Backend Tutorial](https://youtu.be/V1hRd3cpzd0)
+- [GitHub Tutorial - Video](https://youtu.be/tqWkCYLa-_M)
+- [GitHub Backend Tutorial - Video](https://youtu.be/V1hRd3cpzd0)
 
 ## About
 IBSAWeb is a team of Indonesian students, domestic and abroad, working together to create a community for Indonesian students here at UCLA. We understand the struggle of international students coming to the United States from Indonesia and we want to welcome them with open arms. We are hoping to create a community of understanding and nurturing to further help students succeed in whatever their career goals are after college. 
