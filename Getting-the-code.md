@@ -40,7 +40,7 @@ npm install
  * recloning, skip the command above
  */
 
-npm run dev
+npm run server
 ```
 
 **Front end:**
@@ -52,6 +52,16 @@ cd frontend
 npm install (run this only once)
 
 npm start
+```
+
+**Full stack:**
+For overall running, if you are developing, you will run (in the root directory):
+```
+npm run dev
+```
+In order to ensure a launch-ready deployment, please run (in the root directory): 
+```
+npm run deploy
 ```
 
 NOTE: A .env file will be needed to run this project. If you are a contributor, please email a Repo Manager to get a .env file.
