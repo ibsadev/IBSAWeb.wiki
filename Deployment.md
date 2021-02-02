@@ -8,16 +8,21 @@ For this matter, Heroku is our current deployment service, with it being the che
 # Process of Deployment
 1. Checkout submaster
 > a. `git checkout submaster`
+
 > b. `git pull`
 2. Create a build environment and check all changes on port 3000 propagate into port 8000 by running the following
 > a. `npm run deploy`
 3. Push the changes to submaster
 > a. `git add *`
+
 > b. `git commit -m <Some message>`
+
 > c. `git push`
 4. Merge submaster to master
 > a. `git pull`
+
 > b. `git checkout master`
+
 > c. `git merge submaster` 
 
 That's it! In a few minutes, Heroku should show your new changes.
