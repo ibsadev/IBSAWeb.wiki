@@ -39,6 +39,4 @@ Labels help us organize what type of issues they are. They're even color-coded t
 - repo: GitHub Repository Upkeep
 - wontfix: This will not be worked on
 
-Wait... That's pretty much it. I don't know what else to write. Go forth and code or test or whatever it is you're doing here! 
-
-Return [Home](https://github.com/ibsadev/IBSAWeb/wiki)
+The final tutorial for Project Managers: [Deployment](https://github.com/ibsadev/IBSAWeb/wiki/Deployment)
