@@ -27,3 +27,5 @@ For this matter, Heroku is our current deployment service, with it being the che
 > c. `git merge submaster` 
 
 That's it! In a few minutes, Heroku should show your new changes.
+
+Return [Home](https://github.com/ibsadev/IBSAWeb/wiki)
