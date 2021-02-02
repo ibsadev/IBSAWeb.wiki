@@ -1,4 +1,5 @@
 The penultimate tutorial: [Issues and Projects](https://github.com/ibsadev/IBSAWeb/wiki/Issues-and-Projects)
+
 Also helpful: [Branches](https://github.com/ibsadev/IBSAWeb/wiki/Branches)
 
 Our project will for the most part lie in the submaster branch. For this matter, all developers will only be making merges into submaster. Project managers, however, will be in charge of the master branch and merging from submaster. This process is relatively simple, as most of the process will be streamlined without the worry of running into merge conflicts for this last part.
