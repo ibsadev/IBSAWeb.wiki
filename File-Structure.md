@@ -64,5 +64,7 @@ root
 |-- shared (Files containing constants/functions that can be shared/reused across modules)
 |   |-- ..
 |
+|-- static.js (Static file routing for deployment)
+|
 |-- app.js (Entry point for backend/server)
 ```         
