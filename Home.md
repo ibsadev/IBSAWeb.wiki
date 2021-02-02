@@ -76,6 +76,7 @@ _GitHub:_ https://github.com/ntjoar
 - [Pull Requests and Reviews](https://github.com/ibsadev/IBSAWeb/wiki/Pull-Requests-and-Reviews)
 - [Issues and Projects](https://github.com/ibsadev/IBSAWeb/wiki/Issues-and-Projects)
 - [Roles](https://github.com/ibsadev/IBSAWeb/wiki/Roles)
+- [Deployment](https://github.com/ibsadev/IBSAWeb/wiki/Deployment)
 
 ### Frontend and Backend Team
 - [Branches](https://github.com/ibsadev/IBSAWeb/wiki/Branches)
