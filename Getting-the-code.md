@@ -55,13 +55,18 @@ npm start
 ```
 
 **Full stack:**
-For overall running, if you are developing, you will run (in the root directory):
+For overall running, if you are developing, you will run (in the root directory on Mac):
 ```
-npm run dev
+chmod +x dev.sh (You only have to run this once. This gives permission for you to execute the sh file)
+./dev.sh <branch_name>
 ```
-In order to ensure a launch-ready deployment, please run (in the root directory): 
+For overall running, if you are developing, you will run (in the root directory on Windows):
 ```
-npm run deploy
+.\dev.bat <branch_name>
+```
+For PROJECT MANAGERS ONLY: In order to ensure a launch-ready deployment, please run (in the root directory): 
+```
+npm run deploy 
 ```
 
 NOTE: A .env file will be needed to run this project. If you are a contributor, please email a Repo Manager to get a .env file.
